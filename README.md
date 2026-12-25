@@ -34,6 +34,9 @@
 6. https://github.com/bggRGjQaUbCoE/PiliPlus 多平台，
 
 
+7. https://github.com/LexianLix/BiliKino BiliKino Windows 液态玻璃第三方客户端，
+
+
 ⭕各种坑：
 1. biliyou(bili_you
 2. Lavender
